@@ -1,5 +1,6 @@
 # 11. Projeto Lanchonete
 
+
 A **Lanchonete Universitária** deseja informatizar parte do seu atendimento. Atualmente, os pedidos são feitos em papel e o controle dos produtos é manual, o que gera erros e demora no processo.
 
 O novo sistema deve permitir:
